@@ -4,9 +4,57 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TraWell</title>
+  <meta name="description"
+    content="Discover stunning island getaways, adventurous camping trips, and scenic road trips with TraWell. Your ultimate guide to wonderful islands and nature relaxation.">
+  <meta name="keywords" content="travel, island, camping, adventure, road trip, nature, relaxation, TraWell, tourism">
+  <meta name="author" content="TraWell Team">
+  <meta name="theme-color" content="#2996E9">
+
+  <!-- Resource Hints -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="dns-prefetch" href="https://cdn-icons-png.flaticon.com">
+
+  <!-- Font Optimization -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+
+  <!-- Preload LCP (First Video Poster) -->
+  <link rel="preload" as="image"
+    href="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=60&w=800">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "TraWell",
+    "description": "Premium travel experiences for islands, camping, and adventures.",
+    "url": "https://trawell.example.com/",
+    "logo": "https://www.onlinelogomaker.com/blog/wp-content/uploads/2017/09/travel-logo-design.jpg"
+  }
+  </script>
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trawell.example.com/">
+  <meta property="og:title" content="TraWell - Explore Wonderful Islands & Adventures">
+  <meta property="og:description"
+    content="Discover stunning island getaways, adventurous camping trips, and scenic road trips with TraWell.">
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&q=80&w=1200">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="TraWell - Explore Wonderful Islands & Adventures">
+  <meta property="twitter:description"
+    content="Discover stunning island getaways, adventurous camping trips, and scenic road trips with TraWell.">
+
+  <title>TraWell - Explore Wonderful Islands & Adventures</title>
 
   <link rel="icon" href="https://www.onlinelogomaker.com/blog/wp-content/uploads/2017/09/travel-logo-design.jpg">
+  <link rel="canonical" href="https://trawell.example.com/">
 
   <!-- Bootstrap CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -19,29 +67,35 @@
 
   <header
     class="position-absolute top-0 start-0 w-100 d-flex justify-content-between align-items-center px-4 px-lg-5 py-3">
-    <a href="#" class="brand text-white text-uppercase fw-bold fs-4 text-decoration-none">TraWell</a>
+    <a href="/" class="brand text-white text-uppercase fw-bold fs-4 text-decoration-none"
+      aria-label="TraWell Home">TraWell</a>
 
-    <div class="menu-btn d-lg-none"></div>
+    <button class="menu-btn d-lg-none" aria-label="Toggle Navigation Menu" aria-expanded="false"></button>
 
-    <div class="navigation d-lg-flex">
+    <nav class="navigation d-lg-flex" aria-label="Main Navigation">
       <div class="navigation-items d-flex">
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#">Explore</a>
-        <a href="#">Gallery</a>
-        <a href="#">Contact</a>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#explore">Explore</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
       </div>
-    </div>
+    </nav>
   </header>
 
   <section class="home d-flex flex-column align-items-start px-4 px-lg-5 pt-5 pb-5">
 
-    <!-- Videos -->
-    <video class="video-slide active" src="/videos/1.mp4" autoplay muted loop></video>
-    <video class="video-slide" src="/videos/2.mp4" autoplay muted loop></video>
-    <video class="video-slide" src="/videos/3.mp4" autoplay muted loop></video>
-    <video class="video-slide" src="/videos/4.mp4" autoplay muted loop></video>
-    <video class="video-slide" src="/videos/5.mp4" autoplay muted loop></video>
+    <!-- Videos (Smart Preloading) -->
+    <video class="video-slide active" src="/videos/1.mp4" autoplay muted loop playsinline preload="auto"
+      poster="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=60&w=800"></video>
+    <video class="video-slide" src="/videos/2.mp4" autoplay muted loop playsinline preload="metadata"
+      poster="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&q=60&w=800"></video>
+    <video class="video-slide" src="/videos/3.mp4" autoplay muted loop playsinline preload="metadata"
+      poster="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=60&w=800"></video>
+    <video class="video-slide" src="/videos/4.mp4" autoplay muted loop playsinline preload="metadata"
+      poster="https://images.unsplash.com/photo-1464851707681-f9d5fdaccea8?auto=format&fit=crop&q=60&w=800"></video>
+    <video class="video-slide" src="/videos/5.mp4" autoplay muted loop playsinline preload="metadata"
+      poster="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&q=60&w=800"></video>
 
     <!-- Content -->
     <div class="content active position-relative">
@@ -102,49 +156,59 @@
 
     <!-- Social Icons -->
     <div class="media-icons">
-      <a href="#"><img src="https://cdn-icons-png.flaticon.com/128/5968/5968764.png" width="25"></a>
-      <a href="#"><img src="https://cdn-icons-png.flaticon.com/128/4138/4138124.png" width="25"></a>
-      <a href="#"><img src="https://cdn-icons-png.flaticon.com/128/5969/5969020.png" width="25"></a>
+      <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Visit our Facebook page">
+        <img src="https://cdn-icons-png.flaticon.com/128/5968/5968764.png" alt="Facebook" width="25" height="25">
+      </a>
+      <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Visit our Instagram page">
+        <img src="https://cdn-icons-png.flaticon.com/128/4138/4138124.png" alt="Instagram" width="25" height="25">
+      </a>
+      <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Visit our Twitter page">
+        <img src="https://cdn-icons-png.flaticon.com/128/5969/5969020.png" alt="Twitter" width="25" height="25">
+      </a>
     </div>
 
     <!-- Slider Dots -->
-    <div class="slider-navigation">
-      <div class="carousel-arrow left-arrow">&#10094;</div>
-      <div class="nav-btn active"></div>
-      <div class="nav-btn"></div>
-      <div class="nav-btn"></div>
-      <div class="nav-btn"></div>
-      <div class="nav-btn"></div>
-      <div class="carousel-arrow right-arrow">&#10095;</div>
+    <div class="slider-navigation" role="group" aria-label="Carousel Navigation">
+      <button class="carousel-arrow left-arrow" aria-label="Previous Slide">&#10094;</button>
+      <button class="nav-btn active" aria-label="Go to Slide 1"></button>
+      <button class="nav-btn" aria-label="Go to Slide 2"></button>
+      <button class="nav-btn" aria-label="Go to Slide 3"></button>
+      <button class="nav-btn" aria-label="Go to Slide 4"></button>
+      <button class="nav-btn" aria-label="Go to Slide 5"></button>
+      <button class="carousel-arrow right-arrow" aria-label="Next Slide">&#10095;</button>
     </div>
 
     <!-- cards repositioned here -->
     <div class="collapse packages-section" id="packages-island">
       <div class="container">
+        <h2 class="text-white text-center mb-4 d-none">Island Packages</h2>
         <div class="row g-4 justify-content-center">
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=80&w=400"
+                alt="Beautiful Maldives crystal water" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Maldives</h6>
+                <h3 class="card-title h6">Maldives</h3>
                 <p class="text-info fw-bold">Rs.30,000</p>
               </div>
             </div>
           </div>
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?auto=format&fit=crop&q=80&w=400"
+                alt="Lakshadweep island scenery" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Lakshadweep</h6>
+                <h3 class="card-title h6">Lakshadweep</h3>
                 <p class="text-info fw-bold">Rs.25,000</p>
               </div>
             </div>
           </div>
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&q=80&w=400"
+                alt="Mauritius tropical beach" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Mauritius</h6>
+                <h3 class="card-title h6">Mauritius</h3>
                 <p class="text-info fw-bold">Rs.3,00,000</p>
               </div>
             </div>
@@ -155,30 +219,34 @@
 
     <div class="collapse packages-section" id="packages-camping">
       <div class="container">
+        <h2 class="text-white text-center mb-4 d-none">Camping Packages</h2>
         <div class="row g-4 justify-content-center">
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&q=80&w=400"
+                alt="Camping in the forest" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Forest Camp</h6>
+                <h3 class="card-title h6">Forest Camp</h3>
                 <p class="text-info fw-bold">Rs.15,000</p>
               </div>
             </div>
           </div>
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&q=80&w=400"
+                alt="Mountain retreat campsite" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Mountain Retreat</h6>
+                <h3 class="card-title h6">Mountain Retreat</h3>
                 <p class="text-info fw-bold">Rs.20,000</p>
               </div>
             </div>
           </div>
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1537225228614-56cc3556d7ed" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1537225228614-56cc3556d7ed?auto=format&fit=crop&q=80&w=400"
+                alt="Tent under starry night" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Starry Night</h6>
+                <h3 class="card-title h6">Starry Night</h3>
                 <p class="text-info fw-bold">Rs.12,000</p>
               </div>
             </div>
@@ -189,30 +257,34 @@
 
     <div class="collapse packages-section" id="packages-offroad">
       <div class="container">
+        <h2 class="text-white text-center mb-4 d-none">Off Road Packages</h2>
         <div class="row g-4 justify-content-center">
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=400"
+                alt="Off-road vehicle on tracks" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Wild Tracks</h6>
+                <h3 class="card-title h6">Wild Tracks</h3>
                 <p class="text-info fw-bold">Rs.45,000</p>
               </div>
             </div>
           </div>
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1547234935-80c7145ec969" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&q=80&w=400"
+                alt="Desert safari adventure" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Desert Safari</h6>
+                <h3 class="card-title h6">Desert Safari</h3>
                 <p class="text-info fw-bold">Rs.55,000</p>
               </div>
             </div>
           </div>
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1541443131876-44b03de101c5" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1541443131876-44b03de101c5?auto=format&fit=crop&q=80&w=400"
+                alt="Mountain peak off-road trail" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Mountain Peak</h6>
+                <h3 class="card-title h6">Mountain Peak</h3>
                 <p class="text-info fw-bold">Rs.60,000</p>
               </div>
             </div>
@@ -223,30 +295,34 @@
 
     <div class="collapse packages-section" id="packages-roadtrip">
       <div class="container">
+        <h2 class="text-white text-center mb-4 d-none">Road Trip Packages</h2>
         <div class="row g-4 justify-content-center">
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1464851707681-f9d5fdaccea8" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1464851707681-f9d5fdaccea8?auto=format&fit=crop&q=80&w=400"
+                alt="Scenic coastal drive" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Coastal Drive</h6>
+                <h3 class="card-title h6">Coastal Drive</h3>
                 <p class="text-info fw-bold">Rs.35,000</p>
               </div>
             </div>
           </div>
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=400"
+                alt="Open highway road trip" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Highway Run</h6>
+                <h3 class="card-title h6">Highway Run</h3>
                 <p class="text-info fw-bold">Rs.28,000</p>
               </div>
             </div>
           </div>
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1506012787146-f92b2d7d6d96" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1506012787146-f92b2d7d6d96?auto=format&fit=crop&q=80&w=400"
+                alt="Beautiful scenic route" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Scenic Route</h6>
+                <h3 class="card-title h6">Scenic Route</h3>
                 <p class="text-info fw-bold">Rs.32,000</p>
               </div>
             </div>
@@ -257,30 +333,34 @@
 
     <div class="collapse packages-section" id="packages-nature">
       <div class="container">
+        <h2 class="text-white text-center mb-4 d-none">Nature Packages</h2>
         <div class="row g-4 justify-content-center">
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&q=80&w=400"
+                alt="Lush green forest" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Green Forest</h6>
+                <h3 class="card-title h6">Green Forest</h3>
                 <p class="text-info fw-bold">Rs.10,000</p>
               </div>
             </div>
           </div>
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&q=80&w=400"
+                alt="Pure serenity nature scene" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Pure Serenity</h6>
+                <h3 class="card-title h6">Pure Serenity</h3>
                 <p class="text-info fw-bold">Rs.18,000</p>
               </div>
             </div>
           </div>
           <div class="col-10 col-sm-6 col-md-4 col-lg-3">
             <div class="card">
-              <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e" class="card-img-top">
+              <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&q=80&w=400"
+                alt="Mountain breeze scenery" class="card-img-top" loading="lazy" width="400" height="250">
               <div class="card-body text-center">
-                <h6 class="card-title">Mountain Breeze</h6>
+                <h3 class="card-title h6">Mountain Breeze</h3>
                 <p class="text-info fw-bold">Rs.22,000</p>
               </div>
             </div>
